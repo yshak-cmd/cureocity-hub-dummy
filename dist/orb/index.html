@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e8">
+  <meta name="description" content="Your personal AI health agent. Bring your health questions, plans and progress together with Orb. Start a conversation on WhatsApp.">
+  <meta property="og:title" content="What works for your health? Orb tells you first.">
+  <meta property="og:description" content="Your personal AI health agent for everyday health, food, fitness and connected support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cureocity-hub-dummy.vercel.app/orb/">
+  <meta property="og:image" content="https://cureocity-hub-dummy.vercel.app/assets/travel-training-v4.webp">
+  <title>Orb Health Agent | Cureocity</title>
+  <link rel="canonical" href="https://cureocity-hub-dummy.vercel.app/orb/">
+  <link rel="icon" href="/assets/orb-icon.webp" type="image/webp">
+  <link rel="preload" href="/assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/orb/styles.css">
+  <script src="/orb/app.js" defer></script>
+  <script src="/orb/testimonials.js" defer></script>
+</head>
+<body class="orb-page">
+  <a class="skip-link" href="#ask-orb">Skip to ask Orb</a>
+  <header class="ob-header wrap">
+    <a class="brand" href="/" aria-label="Cureocity home"><img src="/assets/cureocity-logo.webp" alt="Cureocity" width="913" height="154"></a>
+    <nav aria-label="Main navigation"><a href="/">The Hub</a><a href="/orb/" aria-current="page">Health Agent</a><a href="/weight-loss/">Weight Loss</a></nav>
+    <a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20my%20health%20and%20fitness.">Ask Orb Agent</a>
+  </header>
+  <main>
+    <section class="ob-hero wrap" id="ask-orb" aria-labelledby="orb-title">
+      <p class="section-label">Your personal AI health agent</p>
+      <h1 id="orb-title">What works for your health? Orb tells you first.</h1>
+      <form class="ob-question" action="https://wa.me/918921846821" method="get" target="_blank" rel="noopener">
+        <label class="sr-only" for="orb-question">Your health or fitness question</label>
+        <input id="orb-question" type="text" name="text" maxlength="2000" placeholder="Ask Orb a question…" required aria-describedby="question-error">
+        <button class="ob-question-send" type="submit" aria-label="Continue with your question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+        <p class="ob-question-error" id="question-error" role="alert" hidden></p>
+      </form>
+      <div class="ob-prompts" aria-label="Try a question" hidden>
+        <button type="button" data-question="What should I focus on for my health today?">What should I focus on today?</button>
+        <button type="button" data-question="Can you help me plan my meals around my daily routine?">Help me plan my meals</button>
+        <button type="button" data-question="How can I follow my training plan while travelling?">Training while travelling</button>
+      </div>
+      <a class="ob-connect-note" href="#connect-health">Connect your health in Orb for more precise answers</a>
+    </section>
+
+    <section class="ob-connect section wrap" id="connect-health" aria-labelledby="connect-title">
+      <div class="ob-copy"><h2 class="section-title" id="connect-title">Bring your health into one place.</h2><p>From health questions and lab results to personalized plans and expert care, Orb brings your health together in one place.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20connect%20my%20health%20information%20and%20understand%20how%20to%20get%20started.">Connect My Health</a></div>
+      <div class="ob-health-map" role="img" aria-label="Orb connects your health questions, lab results, personalized plans and expert care.">
+        <svg class="ob-map-lines" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true"><path d="M125 80C125 165 300 100 300 210M475 80C475 165 300 100 300 210M125 340C125 255 300 320 300 210M475 340C475 255 300 320 300 210"/></svg>
+        <div class="ob-map-node ob-map-questions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H4l1-4a8 8 0 1 1 15-4Z"/><path d="M8 10h8M8 14h5"/></svg><span>Health questions</span></div>
+        <div class="ob-map-node ob-map-labs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v7l-6 9a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M8 15h8"/></svg><span>Lab results</span></div>
+        <div class="ob-map-orb" aria-hidden="true">orb</div>
+        <div class="ob-map-node ob-map-plans"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 9 1 1 2-2M13 9h3m-8 6 1 1 2-2M13 15h3"/></svg><span>Personalized plans</span></div>
+        <div class="ob-map-node ob-map-experts"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 5a3 3 0 0 1 0 6m1 4a4 4 0 0 1 3 4v2"/></svg><span>Expert care</span></div>
+      </div>
+    </section>
+
+    <section class="ob-start" id="starting-point" aria-labelledby="starting-point-title">
+      <div class="ob-start-image"><img src="/assets/community-outdoors.webp" alt="Illustrative outdoor fitness community in Kerala" loading="lazy" width="1536" height="1024"></div>
+      <div class="ob-start-copy"><h2 class="section-title" id="starting-point-title">One place to start with your health</h2><p>You don't need to know whether you need a doctor, what workout, diet or just an answer. Start with Orb and we'll help you figure out what comes next.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20help%20finding%20the%20right%20starting%20point%20for%20my%20health.">Know what works for your health</a></div>
+    </section>
+
+    <section class="ob-assess section wrap" id="ongoing-assessment" aria-labelledby="assessment-title">
+      <div class="ob-copy"><h2 class="section-title" id="assessment-title">Your health changes. Orb keeps assessing it.</h2><p>Orb asks questions and reviews updates as your health and routine change. Your results appear in the Orb app and in your chat.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20review%20my%20health%20and%20routine%20and%20understand%20my%20next%20steps.">Chat with Orb on WhatsApp</a></div>
+      <div class="ob-app-panel"><img src="/assets/orb-home.webp" alt="Orb app showing health insights, readiness and recovery information" loading="lazy" width="787" height="1600"></div>
+    </section>
+
+    <section class="ob-follow section wrap" id="check-ins" aria-labelledby="check-ins-title">
+      <div class="ob-follow-visual"><img src="/assets/travel-training-v4.webp" alt="Illustrative person checking her phone while following a training routine away from home" loading="lazy" width="1536" height="1024"><div class="ob-check-in"><p>Illustrative check-in</p><div><span class="ob-small-mark" aria-hidden="true">orb</span><strong>How are you feeling today?</strong></div></div></div>
+      <div class="ob-copy"><h2 class="section-title" id="check-ins-title">You don’t have to ask. Orb knows what to ask and checks in.</h2><p>Orb reminds you about your daily health, asks how you’re doing and follows up on your replies.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20connect%20my%20health%20information%20for%20guidance%20and%20follow-ups.">Connect My Health in ORB</a></div>
+    </section>
+
+    <section class="ob-plans section wrap" id="personal-plans" aria-labelledby="plans-title">
+      <header class="ob-plans-intro centered"><h2 class="section-title centered" id="plans-title">Orb tells you what you're supposed to do today.</h2><p>Get a personal food and fitness program that fits your Kerala meals, work hours and gym time. Orb adjusts it as you progress.</p></header>
+      <div class="ob-plan-grid">
+        <article class="ob-plan-card"><div class="ob-plan-image"><img src="/assets/nutrition-lunch.webp" alt="Illustrative balanced meal with familiar Kerala foods" loading="lazy" width="1536" height="1024"></div><div class="ob-plan-copy"><h3>Make your next meal easier to decide.</h3><p>Orb builds a diet plan around your goals, usual Kerala meals and daily routine.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20get%20my%20free%20diet%20plan%20based%20on%20my%20goals%2C%20usual%20Kerala%20meals%20and%20daily%20routine.">Get my free diet plan</a></div></article>
+        <article class="ob-plan-card"><div class="ob-plan-image"><img src="/assets/training-guidance.webp" alt="Illustrative coach-guided strength training session" loading="lazy" width="1536" height="1024"></div><div class="ob-plan-copy"><h3>Know what to train today.</h3><p>Orb builds a workout plan around your fitness level, goals and available training time.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20get%20my%20free%20workout%20plan%20based%20on%20my%20fitness%20level%2C%20goals%20and%20available%20training%20time.">Get my free workout plan</a></div></article>
+      </div>
+    </section>
+
+    <section class="ob-experts" id="expert-support" aria-labelledby="experts-title">
+      <div class="ob-experts-layout wrap"><div class="ob-copy"><h2 class="section-title" id="experts-title">Orb knows when to connect you with a professional.</h2><p>No appointments or video calls. A doctor, trainer, dietitian or health coach joins Orb’s chat to help you decide what to do next.</p><a class="button button-light" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20connecting%20with%20the%20right%20health%20professional.">Chat with Orb</a></div>
+        <div class="ob-expert-grid">
+          <figure><img src="/assets/doctor-led-v4.webp" alt="Illustrative doctor consultation" loading="lazy" width="1536" height="1024"><figcaption>Doctor</figcaption></figure>
+          <figure><img src="/assets/training-guidance.webp" alt="Illustrative trainer supporting a workout" loading="lazy" width="1536" height="1024"><figcaption>Trainer</figcaption></figure>
+          <figure><img src="/assets/dietitian-guidance.webp" alt="Illustrative nutrition consultation" loading="lazy" width="1536" height="1024"><figcaption>Dietitian</figcaption></figure>
+          <figure><img src="/assets/assessment-session.webp" alt="Illustrative health coach during an assessment" loading="lazy" width="1536" height="1024"><figcaption>Health coach</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="ob-closing section wrap centered" id="connected-care" aria-labelledby="care-title"><h2 class="section-title centered" id="care-title">Care that never stops.</h2><p>Your health data, progress, and follow-ups stay connected, so Orb always knows where to guide you next.</p><a class="button button-primary" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20my%20health%20and%20fitness.">Chat with Orb</a></section>
+    <section class="ob-topics" id="your-focus" aria-labelledby="focus-title">
+      <div class="section wrap centered">
+        <h2 class="section-title centered" id="focus-title">What are you working on?</h2>
+        <p>Choose a goal or concern. Start a conversation with Orb.</p>
+        <ul class="ob-topic-list">
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20weight%20loss%20and%20finding%20a%20starting%20point%20that%20fits%20my%20routine.">Weight loss</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20discuss%20PCOS-related%20concerns%20and%20understand%20what%20professional%20support%20may%20be%20appropriate.">PCOS</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20building%20muscle%20with%20food%20and%20training%20that%20fit%20my%20routine.">Muscle gain</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20help%20understanding%20my%20sugar%20cravings%20and%20where%20to%20start.">Sugar cravings</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20improving%20my%20sleep%20routine.">Better sleep</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20discuss%20my%20energy%20levels%20and%20understand%20what%20to%20look%20at%20next.">More energy</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20help%20with%20everyday%20food%20choices%20and%20a%20nutrition%20plan%20that%20fits%20my%20routine.">Nutrition</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20help%20staying%20consistent%20with%20my%20workouts.">Workout consistency</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20guidance%20on%20everyday%20stress%20and%20recovery.">Stress &amp; recovery</a></li>
+          <li><a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27m%20not%20sure%20where%20to%20start%20with%20my%20health%20and%20fitness.%20Can%20you%20help%20me%20find%20my%20starting%20point%3F">Not sure where to start</a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="doctors section wrap" id="doctors" aria-labelledby="doctors-title">
+      <h2 class="section-title centered" id="doctors-title">Built by doctors, designed for life</h2>
+      <div class="doctor-grid">
+        <article class="doctor-card">
+          <div class="doctor-portrait doctor-portrait-lubna"><img src="/assets/doctors-reference.png" alt="Dr Lubna Ali" loading="lazy" width="1209" height="431"></div>
+          <div class="doctor-copy">
+            <blockquote><span class="quote-mark" aria-hidden="true">“</span><p>Turn your health insights into practical daily actions tailored to your goals.</p></blockquote>
+            <div class="doctor-byline"><h3>Dr Lubna Ali</h3><p>Medical Director, Cureocity</p></div>
+          </div>
+        </article>
+        <article class="doctor-card">
+          <div class="doctor-portrait doctor-portrait-vijesh"><img src="/assets/doctors-reference.png" alt="Dr Vijesh Vijayan" loading="lazy" width="1209" height="431"></div>
+          <div class="doctor-copy">
+            <blockquote><span class="quote-mark" aria-hidden="true">“</span><p>Turn your health insights into practical daily actions tailored to your goals.</p></blockquote>
+            <div class="doctor-byline"><h3>Dr Vijesh Vijayan</h3><p>Medical Director, Cureocity</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="wrap"><h2 class="section-title centered" id="testimonials-title">From the Cureocity community</h2></div>
+      <div class="testimonial-track wrap" id="testimonial-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Member testimonials. Use left and right arrow keys to browse.">
+        <figure class="testimonial-card" role="group" aria-label="Testimonial 1 of 4"><div class="testimonial-poster testimonial-poster-1"><img src="/assets/testimonials-reference.png" alt="Member in a black tracksuit at the Cureocity hub" loading="lazy" width="1193" height="677"></div><a class="testimonial-play" href="https://vimeo.com/1245465915" data-testimonial-video="1245465915" data-testimonial-number="1" target="_blank" rel="noopener" aria-label="Play member testimonial 1"><span class="play-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z"/></svg></span></a></figure>
+        <figure class="testimonial-card" role="group" aria-label="Testimonial 2 of 4"><div class="testimonial-poster testimonial-poster-2"><img src="/assets/testimonials-reference.png" alt="Member in a blue training top sharing her experience" loading="lazy" width="1193" height="677"></div><a class="testimonial-play" href="https://vimeo.com/1245465921" data-testimonial-video="1245465921" data-testimonial-number="2" target="_blank" rel="noopener" aria-label="Play member testimonial 2"><span class="play-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z"/></svg></span></a></figure>
+        <figure class="testimonial-card" role="group" aria-label="Testimonial 3 of 4"><div class="testimonial-poster testimonial-poster-3"><img src="/assets/testimonials-reference.png" alt="Member resting during a recovery session" loading="lazy" width="1193" height="677"></div><a class="testimonial-play" href="https://vimeo.com/1245465922" data-testimonial-video="1245465922" data-testimonial-number="3" target="_blank" rel="noopener" aria-label="Play member testimonial 3"><span class="play-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z"/></svg></span></a></figure>
+        <figure class="testimonial-card" role="group" aria-label="Testimonial 4 of 4"><div class="testimonial-poster testimonial-poster-4"><img src="/assets/testimonials-reference.png" alt="Seated member in a navy outfit sharing her experience" loading="lazy" width="1193" height="677"></div><a class="testimonial-play" href="https://vimeo.com/1245465917" data-testimonial-video="1245465917" data-testimonial-number="4" target="_blank" rel="noopener" aria-label="Play member testimonial 4"><span class="play-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z"/></svg></span></a></figure>
+      </div>
+      <div class="testimonial-navigation wrap" hidden>
+        <p class="testimonial-status" role="status" aria-live="polite">1 / 4</p>
+        <div class="testimonial-controls"><button class="icon-button" type="button" data-testimonial-prev aria-controls="testimonial-track" aria-label="Previous testimonial" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button class="icon-button" type="button" data-testimonial-next aria-controls="testimonial-track" aria-label="Next testimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div>
+      </div>
+    </section>
+
+    <section class="ob-privacy section wrap" id="your-data" aria-labelledby="privacy-title">
+      <h2 class="section-title centered" id="privacy-title">Your health data,<br>handled with care.</h2>
+      <div class="ob-privacy-grid">
+        <article class="ob-privacy-card">
+          <span class="ob-privacy-icon ob-security-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></span>
+          <h3>Security</h3>
+          <p>Access to health records is limited by role and recorded in access logs.</p>
+          <a class="ob-privacy-link" href="https://play.google.com/store/apps/datasafety?id=com.cureocity.app" target="_blank" rel="noopener">Data safety</a>
+        </article>
+        <article class="ob-privacy-card">
+          <span class="ob-privacy-icon ob-privacy-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></svg></span>
+          <h3>Privacy</h3>
+          <p>Choose when to share your Health Vault and revoke access when needed.</p>
+          <a class="ob-privacy-link" href="https://cureocity.in/terms-conditions" target="_blank" rel="noopener">Privacy terms</a>
+        </article>
+        <article class="ob-privacy-card">
+          <span class="ob-privacy-icon ob-control-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg></span>
+          <h3>Control</h3>
+          <p>You retain ownership of information you submit and can request access, correction, export or deletion.</p>
+          <a class="ob-privacy-link" href="https://cureocity.in/terms-conditions" target="_blank" rel="noopener">Sharing controls</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="faq-wrap wrap">
+        <h2 class="section-title centered" id="faq-title">Questions you might have</h2>
+        <div class="faq-list">
+          <details name="orb-faq"><summary>Is Orb free to use?<span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="faq-answer"><p>Orb has free and paid options. You can ask for a free diet or workout plan. Other features and ongoing services depend on your plan; check current inclusions and prices before upgrading.</p></div></details>
+          <details name="orb-faq"><summary>Is my health data safe?<span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="faq-answer"><p>You can control sharing of your Health Vault and Family Health Circle information, revoke access and request deletion of your data. Review the app’s <a href="https://play.google.com/store/apps/details?id=com.cureocity.app" target="_blank" rel="noopener">current Data safety information</a> and <a href="https://cureocity.in/terms-conditions" target="_blank" rel="noopener">terms</a> for details.</p></div></details>
+          <details name="orb-faq"><summary>Can Orb replace my doctor?<span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="faq-answer"><p>No. Orb supports everyday health and wellness. It does not replace professional medical advice, diagnosis or treatment.</p></div></details>
+          <details name="orb-faq"><summary>How accurate is Orb?<span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="faq-answer"><p>Orb’s insights depend on your data and connected devices. Results can be incomplete or inaccurate, so check important information and discuss medical decisions with a qualified professional.</p></div></details>
+          <details name="orb-faq"><summary>What kind of questions can I ask?<span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="faq-answer"><p>Ask about training, nutrition, sleep, recovery and everyday wellness, using the health information you choose to connect.</p></div></details>
+          <details name="orb-faq"><summary>Is Orb available on my device?<span class="faq-toggle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="faq-answer"><p>You can start a conversation through WhatsApp. The Orb app is available on <a href="https://play.google.com/store/apps/details?id=com.cureocity.app" target="_blank" rel="noopener">Google Play</a> for compatible Android devices. <a data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20is%20the%20app%20available%20for%20iPhone%3F%20Please%20share%20the%20App%20Store%20link%20if%20available.">Ask about iPhone app availability.</a></p></div></details>
+        </div>
+      </div>
+    </section>
+    <section class="ob-app-cta" id="start-with-orb" aria-labelledby="app-cta-title">
+      <div class="ob-app-cta-layout wrap">
+        <div class="ob-chat-visual"><div class="ob-chat-phone"><img src="/assets/orb-chat-reference.png" alt="Orb Intelligence app preview showing a health conversation about sleep and resting heart rate" loading="lazy" width="2346" height="612"></div><p>App preview</p></div>
+        <div class="ob-app-cta-copy">
+          <h2 class="section-title" id="app-cta-title">Start working on your health</h2>
+          <p>Send a meal photo, talk about your workout or ask a health question on WhatsApp.</p>
+          <div class="ob-app-actions">
+            <a class="button button-light" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20start%20working%20on%20my%20health.">Chat with agent</a>
+            <a class="button ob-app-pro" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20I%27d%20like%20to%20upgrade%20to%20Pro.%20Please%20share%20the%20current%20plans%2C%20pricing%20and%20how%20to%20join.">Upgrade to Pro</a>
+          </div>
+          <div class="ob-app-downloads">
+            <a class="ob-play-store" href="https://play.google.com/store/apps/details?id=com.cureocity.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 16 9L4 21Z"/><path d="m4 3 10 9L4 21m10-9 3-3m-3 3 3 3"/></svg><span><small>Get it on</small>Google Play</span></a>
+            <a class="ob-ios-enquiry" data-orb-chat href="https://wa.me/918921846821?text=Hi%20Orb%2C%20is%20the%20app%20available%20for%20iPhone%3F%20Please%20share%20the%20App%20Store%20link%20if%20available.">Ask about iOS availability</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer ob-footer wrap"><a class="brand" href="/" aria-label="Cureocity home"><img src="/assets/cureocity-logo.webp" alt="Cureocity" width="913" height="154"></a><nav aria-label="Footer navigation"><a href="/">The Hub</a><a href="/orb/" aria-current="page">Health Agent</a><a href="/weight-loss/">Weight Loss</a></nav></footer>
+  <dialog id="testimonial-dialog" aria-labelledby="testimonial-dialog-title">
+    <div class="dialog-top"><h2 id="testimonial-dialog-title">Member testimonial</h2><button class="icon-button" type="button" data-close-testimonial aria-label="Close testimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="testimonial-player-wrap"><iframe id="testimonial-player" src="about:blank" title="Cureocity member testimonial" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <a class="text-link" id="testimonial-external" href="https://vimeo.com/1245465915" target="_blank" rel="noopener">Open video</a>
+  </dialog>
+</body>
+</html>
